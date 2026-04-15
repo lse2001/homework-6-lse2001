@@ -1,7 +1,3 @@
-//
-// Created by Lucas Seitz on 4/15/26.
-//
-
 #ifndef MYVECTORS_H
 #define MYVECTORS_H
 

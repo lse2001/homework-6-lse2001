@@ -14,6 +14,9 @@ std::vector<int> randomVector(size_t n) {
     std::default_random_engine eng(rd());
     std::uniform_int_distribution<int> dist(0, n-1);
 
+    // n controls how many elements are in the vector
+    // dist(0, n - 1) controls what values those elements can be
+
     // fill vector
     for (size_t i = 0; i < n; ++i) {
         result.push_back(dist(eng));
